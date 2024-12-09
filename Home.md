@@ -26,14 +26,14 @@ This software operates on Expo, more specifically on Expo Go as a mobile health 
 ### Home
 This page is titled as FitnessTracker that conveniently directs the user to enter their amount of steps, distance, and calories burned.
 
-### Explore
-This page contains other functionalities and convenient settings for user personalization and experience.
+### Login
+This page allows users to create an account and records their information, including an associated email and password.
 
 ### DietScreen
-This page records a food item and its calorie intake to help the user track their history of consumption.
+This page allows users to record a food item and its calorie intake to help the user track their history of consumption.
 
 ### SleepScreen
-This page records the user's amount of sleep to help track their history of sleep.
+This page allows users to record their hours of sleep to help track their history of sleep.
 
 ### ExerciseScreen
 This page provides information regarding exercises the user may be interested in or enable them to perform correct fitness motions.
