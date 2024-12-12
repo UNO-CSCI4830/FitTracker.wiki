@@ -48,3 +48,8 @@ This page provides information regarding exercises the user may be interested in
 **Isaac Sarmiento-Herrera** - Tester/support
 
 **Tony Thompson** - Tester/support
+
+
+Sprint Information:
+https://github.com/UNO-CSCI4830/FitTracker/tree/main/sprintDocumentation
+
