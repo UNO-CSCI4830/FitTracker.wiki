@@ -50,6 +50,6 @@ This page provides information regarding exercises the user may be interested in
 **Tony Thompson** - Tester/support
 
 
-Sprint Information:
+# Sprint Information:
 https://github.com/UNO-CSCI4830/FitTracker/tree/main/sprintDocumentation
 
